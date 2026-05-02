@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body{
+
+            margin: 0;
+            padding: 0;
+              display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+      flex-direction: column;
+      color: chartreuse;
+
+        }
+        .heading{
+    
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+      flex-direction: column;
+
+
+ 
+        }
+        .Animationbox{
+          margin: 0;
+        }
+        .card{
+            width: 100px;
+        height: 100px;
+        border-radius: 10px;
+        margin: 15px;
+        border: 14px solid yellowgreen;
+        animation-name: card;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-direction:alternate-reverse ;
+        animation-timing-function: ease-in-out;
+        animation-delay: 2s;
+        }
+        @keyframes card {
+            0%{
+                transform:translateX(0) rotate(0deg);
+            }
+             25%{
+            transform:translateX(250px) rotate(90deg);
+            }
+             50%{
+                transform:translateY(250px) rotate(180deg);
+            
+            }
+             75%{
+                transform:translateX(250px) rotate(0deg);
+            
+            } 
+             100%{
+            transform:translateX(250px) rotate(360deg);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="heading">
+        <h1>MY first project on animation</h1>
+        <h2>Animation is joyful topic</h2>
+    </div>
+    <div class="Animationbox">
+        <div class="card">card1</div>
+        <div class="card">card2</div>
+        <div class="card">card3</div>
+        <div class="card">card4</div>
+    </div>
+</body>
+</html>
